@@ -4,7 +4,7 @@ const PublicSpeakingPros4 = () => {
     "https://forms.gle/VifN1wXRHGvdVj9Q9";
 
   const coverImage =
-    "/assets/publicSpeaking/publicSpeaking4.0.jpeg";
+    "/assets/publicSpeaking/publicSpeakingpros4.0.jpeg";
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 via-sky-50 to-white flex flex-col items-center p-4 md:p-6">

@@ -12,6 +12,7 @@ import CareerTalkSeries6 from "./careerTalk6.jsx";
 import primeBank from "./primeBank.jsx";
 import UsGreencard from "./UsGreencard.jsx";
 import PublicSpeakingPros4 from "./publicSpeaking4.0.jsx";
+import ErasmusMundus from "./erasmus_mundus.jsx";
 
 const Update = () => {
   return (
@@ -23,6 +24,12 @@ const Update = () => {
              Club Updates
             </h1>
 
+
+
+      {/* Erasmus Mundus Section */}  
+        <section className="bg-white shadow-lg rounded-2xl p-2">
+        <ErasmusMundus />
+      </section>
 
 
             <section className="bg-white shadow-lg rounded-2xl p-2">
