@@ -1,4 +1,4 @@
-const registrationUrl = "https://forms.gle/HgCck67qVeKqwNPWA";
+﻿const registrationUrl = "https://forms.gle/HgCck67qVeKqwNPWA";
 const posterUrl = "/assets/Erasmus_Mundus/Erasmus_Mundus.jpeg";
 
 const highlights = [
@@ -11,156 +11,156 @@ const highlights = [
   "Interactive Question and Answer Session",
 ];
 
-const registrationClassName =
-  "inline-flex min-h-12 w-full items-center justify-center rounded-xl bg-blue-800 px-6 py-3 text-center font-semibold text-white shadow-sm transition-colors hover:bg-blue-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-800 sm:w-auto";
+// Namespaced styles avoid the site's global Bootstrap/Tailwind utility collisions.
+const eventStyles = `
+  .kucc-erasmus { width: 100%; min-width: 0; color: #334155; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.65; text-align: left; }
+  .kucc-erasmus *, .kucc-erasmus *::before, .kucc-erasmus *::after { box-sizing: border-box; }
+  .kucc-erasmus h1, .kucc-erasmus h2, .kucc-erasmus p, .kucc-erasmus figure, .kucc-erasmus dl, .kucc-erasmus dd, .kucc-erasmus ul { margin: 0; }
+  .kucc-erasmus .em-card { max-width: 1120px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; }
+  .kucc-erasmus .em-header { padding: 20px 16px; border-bottom: 1px solid #e2e8f0; }
+  .kucc-erasmus .em-eyebrow { margin-bottom: 12px; color: #1e40af; font-size: 18px; font-weight: 700; line-height: 1.4; }
+  .kucc-erasmus h1 { max-width: 900px; color: #172554; font-size: 22px; font-weight: 700; line-height: 1.3; overflow-wrap: break-word; }
+  .kucc-erasmus .em-subtitle { display: block; margin-top: 10px; font-size: 16px; font-weight: 500; line-height: 1.5; color: #475569; }
+  .kucc-erasmus .em-intro { max-width: 800px; margin-top: 16px; }
+  .kucc-erasmus .em-audience { margin-top: 12px; color: #475569; font-size: 13px; }
+  .kucc-erasmus .em-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 16px; align-items: start; }
+  .kucc-erasmus .em-column { min-width: 0; display: grid; gap: 24px; }
+  .kucc-erasmus .em-poster { min-width: 0; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; }
+  .kucc-erasmus .em-poster-link { display: block; }
+  .kucc-erasmus .em-poster img { display: block; width: 100%; max-width: 100%; height: auto; object-fit: contain; }
+  .kucc-erasmus figcaption { padding: 10px 12px; border-top: 1px solid #e2e8f0; font-size: 12px; line-height: 1.5; color: #64748b; }
+  .kucc-erasmus h2 { font-size: 18px; line-height: 1.4; font-weight: 700; color: #172554; }
+  .kucc-erasmus .em-details { min-width: 0; }
+  .kucc-erasmus .em-details h2 { padding-bottom: 12px; border-bottom: 2px solid #dbeafe; }
+  .kucc-erasmus .em-detail { padding: 13px 0; border-bottom: 1px solid #e2e8f0; }
+  .kucc-erasmus dt { margin: 0 0 4px; font-size: 12px; line-height: 1.5; font-weight: 600; color: #64748b; }
+  .kucc-erasmus dd { min-width: 0; color: #172554; font-size: 15px; font-weight: 600; line-height: 1.5; overflow-wrap: break-word; }
+  .kucc-erasmus .em-secondary { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: #475569; }
+  .kucc-erasmus .em-section + .em-section { border-top: 1px solid #e2e8f0; padding-top: 24px; }
+  .kucc-erasmus .em-section p { margin-top: 12px; }
+  .kucc-erasmus .em-highlights { margin-top: 12px; padding-left: 19px; list-style: disc; }
+  .kucc-erasmus .em-highlights li { padding-left: 2px; margin-top: 9px; }
+  .kucc-erasmus .em-highlights li::marker { color: #1e40af; }
+  .kucc-erasmus .em-organizers { display: grid; gap: 16px; margin-top: 14px; }
+  .kucc-erasmus .em-organizers dd { font-weight: 500; }
+  .kucc-erasmus .em-registration { padding: 20px 16px; background: #f8fafc; border-top: 1px solid #e2e8f0; border-radius: 0 0 16px 16px; }
+  .kucc-erasmus .em-registration p { max-width: 800px; margin-top: 12px; }
+  .kucc-erasmus .em-register { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; width: 100%; margin-top: 20px; padding: 12px 24px; background: #1e40af; border: 1px solid #1e40af; border-radius: 8px; color: #fff; font-size: 15px; font-weight: 600; line-height: 1.5; text-decoration: none; }
+  .kucc-erasmus .em-register:hover { background: #1e3a8a; color: #fff; }
+  .kucc-erasmus a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+  .kucc-erasmus .em-closing { font-size: 13px; color: #64748b; }
+  .kucc-erasmus .em-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  @media (min-width: 640px) {
+    .kucc-erasmus { font-size: 16px; }
+    .kucc-erasmus .em-header, .kucc-erasmus .em-registration { padding: 28px; }
+    .kucc-erasmus .em-layout { padding: 28px; gap: 32px; }
+    .kucc-erasmus .em-eyebrow { font-size: 22px; }
+    .kucc-erasmus h1 { font-size: 30px; }
+    .kucc-erasmus .em-subtitle { font-size: 20px; }
+    .kucc-erasmus h2 { font-size: 21px; }
+    .kucc-erasmus .em-register { width: auto; min-width: 190px; }
+  }
+  @media (min-width: 1024px) {
+    .kucc-erasmus .em-header, .kucc-erasmus .em-registration { padding: 36px; }
+    .kucc-erasmus .em-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 36px; gap: 36px; }
+    .kucc-erasmus h1 { font-size: 34px; }
+  }
+`;
 
-const ErasmusMundus = () => {
-  return (
-    <article className="min-w-0 bg-slate-50 px-0 py-3 text-slate-700 sm:px-6 sm:py-12">
-      <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <header className="border-b border-slate-200 p-4 sm:p-8 lg:p-10">
-          <p className="mb-3 text-lg font-semibold leading-snug text-blue-800 sm:mb-4 sm:text-2xl">
-            Erasmus Mundus Scholarship · Webinar
-          </p>
-          <h1 className="max-w-4xl break-words text-xl font-bold leading-snug text-blue-950 sm:text-3xl sm:leading-tight lg:text-4xl">
-            From Khulna University to the World: Exploring Global Opportunities
-            Through the Erasmus Mundus Scholarship Journey
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed sm:text-lg">
-            Khulna University students aspiring to pursue higher education abroad
-            are invited to join an informative session on the Erasmus Mundus
-            Scholarship Programme.
-          </p>
-          <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5">
-            <p className="text-sm text-slate-600">For Khulna University students</p>
-          </div>
-        </header>
+const ErasmusMundus = () => (
+  <article className="kucc-erasmus">
+    <style>{eventStyles}</style>
+    <div className="em-card">
+      <header className="em-header">
+        <p className="em-eyebrow">Erasmus Mundus Scholarship · Webinar</p>
+        <h1>
+          From Khulna University to the World:
+          <span className="em-subtitle">
+            Exploring Global Opportunities Through the Erasmus Mundus Scholarship Journey
+          </span>
+        </h1>
+        <p className="em-intro">
+          Khulna University students aspiring to pursue higher education abroad
+          are invited to join an informative session on the Erasmus Mundus
+          Scholarship Programme.
+        </p>
+        <p className="em-audience">For Khulna University students</p>
+      </header>
 
-        <div className="grid min-w-0 grid-cols-1 items-start gap-6 p-4 sm:gap-8 sm:p-8 lg:grid-cols-2 lg:gap-10 lg:p-10">
-          <div className="min-w-0 space-y-6">
-            <figure className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-              <a
-                href={posterUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-blue-800"
-              >
-                <img
-                  src={posterUrl}
-                  alt="Erasmus Mundus Scholarship webinar event poster with registration QR code"
-                  className="block h-auto w-full object-contain"
-                  decoding="async"
-                />
-                <span className="sr-only">Open the original poster in a new tab</span>
-              </a>
-              <figcaption className="border-t border-slate-200 px-4 py-3 text-sm leading-relaxed text-slate-600">
-                Scan the QR code to register, or select the poster to view it at
-                its original size in a new tab.
-              </figcaption>
-            </figure>
+      <div className="em-layout">
+        <div className="em-column">
+          <figure className="em-poster">
+            <a href={posterUrl} target="_blank" rel="noopener noreferrer" className="em-poster-link">
+              <img src={posterUrl} alt="Erasmus Mundus Scholarship webinar event poster with registration QR code" decoding="async" />
+              <span className="em-sr-only">Open the original poster in a new tab</span>
+            </a>
+            <figcaption>Tap the poster to view the original image and registration QR code in a new tab.</figcaption>
+          </figure>
 
-            <section className="rounded-xl border border-blue-100 bg-blue-50 p-4 sm:p-6">
-              <h2 className="text-xl font-bold text-blue-950">Event details</h2>
-              <dl className="mt-5 space-y-4 text-sm leading-relaxed sm:text-base">
-                <div>
-                  <dt className="font-semibold text-slate-600">Date</dt>
-                  <dd className="mt-1 font-medium text-blue-950">
-                    <time dateTime="2026-12-19">Saturday, 19 December 2026</time>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="font-semibold text-slate-600">Time</dt>
-                  <dd className="mt-1 font-medium text-blue-950">
-                    <time dateTime="2026-12-19T21:00:00+06:00">
-                      09:00 PM (Bangladesh Standard Time)
-                    </time>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="font-semibold text-slate-600">Platform</dt>
-                  <dd className="mt-1 font-medium text-blue-950">Google Meet</dd>
-                </div>
-                <div>
-                  <dt className="font-semibold text-slate-600">Audience</dt>
-                  <dd className="mt-1 font-medium text-blue-950">Khulna University Students</dd>
-                </div>
-              </dl>
-            </section>
-          </div>
-
-          <div className="min-w-0 space-y-8">
-            <section>
-              <h2 className="text-xl font-bold text-blue-950 sm:text-2xl">About the session</h2>
-              <div className="mt-4 space-y-4 leading-relaxed">
-                <p>
-                  Khulna University Career Club, in collaboration with The Office
-                  of International Affairs, Khulna University, is pleased to
-                  announce this exclusive webinar.
-                </p>
-                <p>
-                  The session aims to provide students with an overview of the
-                  Erasmus Mundus Scholarship Programme, its associated
-                  opportunities, and the prospects of pursuing postgraduate
-                  studies at leading European universities.
-                </p>
+          <section className="em-details">
+            <h2>Event details</h2>
+            <dl>
+              <div className="em-detail">
+                <dt>Date</dt>
+                <dd><time dateTime="2026-12-19">19 December 2026<span className="em-secondary">Saturday</span></time></dd>
               </div>
-            </section>
-
-            <section className="border-t border-slate-200 pt-6">
-              <h2 className="text-xl font-bold text-blue-950 sm:text-2xl">Session highlights</h2>
-              <ul className="mt-4 list-disc space-y-3 pl-5 leading-relaxed marker:text-blue-800">
-                {highlights.map((highlight) => (
-                  <li key={highlight} className="pl-1">{highlight}</li>
-                ))}
-              </ul>
-            </section>
-
-            <section className="border-t border-slate-200 pt-6">
-              <h2 className="text-xl font-bold text-blue-950 sm:text-2xl">Organizers</h2>
-              <dl className="mt-4 space-y-4 leading-relaxed">
-                <div>
-                  <dt className="text-sm font-semibold text-slate-600">Organized by</dt>
-                  <dd className="mt-1 font-semibold text-blue-950">Khulna University Career Club</dd>
-                </div>
-                <div>
-                  <dt className="text-sm font-semibold text-slate-600">In collaboration with</dt>
-                  <dd className="mt-1 font-semibold text-blue-950">
-                    The Office of International Affairs, Khulna University
-                  </dd>
-                </div>
-              </dl>
-            </section>
-          </div>
+              <div className="em-detail">
+                <dt>Time</dt>
+                <dd><time dateTime="2026-12-19T21:00:00+06:00">09:00 PM<span className="em-secondary">Bangladesh Standard Time</span></time></dd>
+              </div>
+              <div className="em-detail"><dt>Platform</dt><dd>Google Meet</dd></div>
+              <div className="em-detail"><dt>Audience</dt><dd>Khulna University Students</dd></div>
+            </dl>
+          </section>
         </div>
 
-        <section className="border-t border-slate-200 bg-slate-50 p-4 sm:p-8 lg:p-10">
-          <h2 className="text-xl font-bold text-blue-950 sm:text-2xl">Take the next step in your academic journey</h2>
-          <p className="mt-3 max-w-3xl leading-relaxed">
-            Interested participants can register through the Google Form or scan
-            the QR code available on the event poster. All interested Khulna
-            University students are encouraged to take advantage of this session.
-          </p>
-          <div className="mt-5">
-            <a
-              href={registrationUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={registrationClassName}
-            >
-              Register Now
-              <span className="sr-only"> (Google Form, opens in a new tab)</span>
-            </a>
-          </div>
-          <p className="mt-6 max-w-3xl text-sm leading-relaxed text-slate-600">
-            Khulna University Career Club remains committed to facilitating
-            students&apos; access to global academic opportunities and supporting
-            their pursuit of higher education.
-          </p>
-         
-        </section>
+        <div className="em-column">
+          <section className="em-section">
+            <h2>About the session</h2>
+            <p>
+              Khulna University Career Club, in collaboration with The Office of
+              International Affairs, Khulna University, is pleased to announce
+              this exclusive webinar.
+            </p>
+            <p>
+              The session aims to provide students with an overview of the Erasmus
+              Mundus Scholarship Programme, its associated opportunities, and the
+              prospects of pursuing postgraduate studies at leading European universities.
+            </p>
+          </section>
+          <section className="em-section">
+            <h2>Session highlights</h2>
+            <ul className="em-highlights">
+              {highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+            </ul>
+          </section>
+          <section className="em-section">
+            <h2>Organizers</h2>
+            <dl className="em-organizers">
+              <div><dt>Organized by</dt><dd>Khulna University Career Club</dd></div>
+              <div><dt>In collaboration with</dt><dd>The Office of International Affairs, Khulna University</dd></div>
+            </dl>
+          </section>
+        </div>
       </div>
-    </article>
-  );
-};
+
+      <section className="em-registration">
+        <h2>Take the next step in your academic journey</h2>
+        <p>
+          Interested participants can register through the Google Form or scan
+          the QR code available on the event poster. All interested Khulna
+          University students are encouraged to take advantage of this session.
+        </p>
+        <a href={registrationUrl} target="_blank" rel="noopener noreferrer" className="em-register">
+          Register Now<span className="em-sr-only"> (Google Form, opens in a new tab)</span>
+        </a>
+        <p className="em-closing">
+          Khulna University Career Club remains committed to facilitating students&apos;
+          access to global academic opportunities and supporting their pursuit of higher education.
+        </p>
+      </section>
+    </div>
+  </article>
+);
 
 export default ErasmusMundus;
