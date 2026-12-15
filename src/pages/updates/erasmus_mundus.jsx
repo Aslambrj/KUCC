@@ -16,13 +16,13 @@ const registrationClassName =
 
 const ErasmusMundus = () => {
   return (
-    <article className="bg-slate-50 px-4 py-8 text-slate-700 sm:px-6 sm:py-12">
+    <article className="min-w-0 bg-slate-50 px-0 py-3 text-slate-700 sm:px-6 sm:py-12">
       <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <header className="border-b border-slate-200 p-5 sm:p-8 lg:p-10">
-          <p className="mb-4 text-xl font-semibold tracking-wide text-blue-800 sm:text-2xl">
+        <header className="border-b border-slate-200 p-4 sm:p-8 lg:p-10">
+          <p className="mb-3 text-lg font-semibold leading-snug text-blue-800 sm:mb-4 sm:text-2xl">
             Erasmus Mundus Scholarship · Webinar
           </p>
-          <h1 className="max-w-4xl text-2xl font-bold leading-tight text-blue-950 sm:text-3xl lg:text-4xl">
+          <h1 className="max-w-4xl break-words text-xl font-bold leading-snug text-blue-950 sm:text-3xl sm:leading-tight lg:text-4xl">
             From Khulna University to the World: Exploring Global Opportunities
             Through the Erasmus Mundus Scholarship Journey
           </h1>
@@ -36,7 +36,7 @@ const ErasmusMundus = () => {
           </div>
         </header>
 
-        <div className="grid items-start gap-8 p-5 sm:p-8 lg:grid-cols-2 lg:gap-10 lg:p-10">
+        <div className="grid min-w-0 grid-cols-1 items-start gap-6 p-4 sm:gap-8 sm:p-8 lg:grid-cols-2 lg:gap-10 lg:p-10">
           <div className="min-w-0 space-y-6">
             <figure className="overflow-hidden rounded-xl border border-slate-200 bg-white">
               <a
@@ -59,7 +59,7 @@ const ErasmusMundus = () => {
               </figcaption>
             </figure>
 
-            <section className="rounded-xl border border-blue-100 bg-blue-50 p-5 sm:p-6">
+            <section className="rounded-xl border border-blue-100 bg-blue-50 p-4 sm:p-6">
               <h2 className="text-xl font-bold text-blue-950">Event details</h2>
               <dl className="mt-5 space-y-4 text-sm leading-relaxed sm:text-base">
                 <div>
@@ -133,7 +133,7 @@ const ErasmusMundus = () => {
           </div>
         </div>
 
-        <section className="border-t border-slate-200 bg-slate-50 p-5 sm:p-8 lg:p-10">
+        <section className="border-t border-slate-200 bg-slate-50 p-4 sm:p-8 lg:p-10">
           <h2 className="text-xl font-bold text-blue-950 sm:text-2xl">Take the next step in your academic journey</h2>
           <p className="mt-3 max-w-3xl leading-relaxed">
             Interested participants can register through the Google Form or scan
